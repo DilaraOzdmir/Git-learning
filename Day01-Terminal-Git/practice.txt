@@ -1,0 +1,2 @@
+learning linux commands
+learning Git fundamentals cat practice.txt
